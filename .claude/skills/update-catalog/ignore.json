@@ -1,0 +1,26 @@
+{
+  "_comment": "Upstream stable-diffusion.cpp docs that are intentionally NOT in catalog.json. check.mjs treats these as 'known' so they don't show up as new-model candidates. When you deliberately skip a new doc, add it here with a reason. When you add a model to the catalog, remove its doc from here (if present).",
+  "infra": {
+    "backend.md": "build/runtime docs, not a model",
+    "build.md": "build docs",
+    "caching.md": "feature docs",
+    "docker.md": "deployment docs",
+    "esrgan.md": "upscaler, not a txt2img model",
+    "hipBLAS_on_Windows.md": "platform build docs",
+    "lcm.md": "sampler/feature docs",
+    "lora.md": "LoRA feature docs",
+    "model_config.md": "config reference",
+    "performance.md": "tuning docs",
+    "photo_maker.md": "feature (PhotoMaker), not a standalone catalog model",
+    "pulid.md": "feature (PuLID id-customization), not a standalone catalog model",
+    "quantization_and_gguf.md": "quantization reference",
+    "rpc.md": "feature docs",
+    "taesd.md": "tiny autoencoder feature, not a model"
+  },
+  "out_of_scope_models": {
+    "ideogram4.md": "needs an unconditional diffusion model; pipeline here is txt2img",
+    "pid.md": "PiD requires a reference image",
+    "wan.md": "video model",
+    "ltx2.md": "video model"
+  }
+}
